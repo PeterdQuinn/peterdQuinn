@@ -1,538 +1,105 @@
-
 <div align="center">
 
-# PETER D. QUINN
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF88,100:0A0A0A&height=200&section=header&text=Peter%20D.%20Quinn&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=I%20build%20software%20that%20runs%20real%20businesses&descAlignY=58&descSize=20" />
 
-### Applied AI Engineer | Full Stack Engineer | Systems Architect | Technical Founder
+<a href="https://fullstackservicesllc.org">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF88&center=true&vCenter=true&width=700&lines=Full+Stack+Engineer+%7C+Applied+AI+Builder;Missed+call%3F+Your+lead+gets+a+text+in+seconds.;Licensed+in+5+states.+I+build+the+software+myself.;Mesa%2C+Arizona" alt="Typing intro" />
+</a>
 
-*Building production AI systems, operational infrastructure, and software that survives contact with the real world.*
-
-[![Full Stack Services](https://img.shields.io/badge/Full_Stack_Services-00FF88?style=for-the-badge)](https://www.fullstackservicesllc.net)
+[![Book a Call](https://img.shields.io/badge/Book_a_Call-00FF88?style=for-the-badge&logo=googlecalendar&logoColor=black)](https://fullstackservicesllc.org/book)
+[![Full Stack Services](https://img.shields.io/badge/Full_Stack_Services-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white)](https://fullstackservicesllc.org)
 [![Learning Lantern](https://img.shields.io/badge/Learning_Lantern-D9A441?style=for-the-badge)](https://learninglantern.academy)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/peterdquinn31/)
-[![X](https://img.shields.io/badge/X-@Full__Stack__P-000000?style=for-the-badge&logo=x)](https://x.com/Full_Stack_P)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/peterdquinn31/)
+[![X](https://img.shields.io/badge/@Full__Stack__P-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Full_Stack_P)
 
 </div>
 
 ---
 
-## About Me
+## I don't just build websites. I build the system behind the business.
 
-I am a full stack engineer, applied AI builder, technical founder, and licensed Life & Health Insurance Producer across five states.
+Leads that get a text back in seconds. Calls that book themselves. Policies tracked from quoted to issued to renewal. Real businesses in Arizona run on what I ship.
 
-My work sits at the intersection of:
-
-- Applied AI
-- Agentic systems
-- Full stack engineering
-- Business automation
-- FinTech
-- InsurTech
-- Cloud infrastructure
-- Data systems
-- E-commerce
-- Operational software
-
-I build beyond the frontend.
-
-I work across architecture, databases, APIs, business logic, integrations, automation, AI orchestration, deployment, monitoring, testing, failure handling, and the operational workflows surrounding the software.
-
-I currently run **[Full Stack Services LLC](https://www.fullstackservicesllc.net)** and build technology across multiple operating companies, including a shared AI operations platform and **[Learning Lantern](https://learninglantern.academy)**, an adaptive AI learning and competency platform.
+**Engineer since 2020. Licensed Life and Health producer in five states. Founder of Full Stack Services LLC and co-founder of Learning Lantern.**
 
 ---
 
-# Current Systems
+## Live work you can click right now
 
-## Full Stack CRM
+| Business | What I built | Live |
+|---|---|---|
+| **Juniors Custom Towing** | Bilingual English and Spanish towing site for a Mesa tow company | [juniorscustomtowing.com](https://www.juniorscustomtowing.com) |
+| **Arizona Preferred Flooring** | Lead generating site for a flooring contractor | [azpreferredflooring.com](https://azpreferredflooring.com) |
+| **Casa de Baca Studios** | Studio brand and booking site | [casadebacastudios.com](https://casadebacastudios.com) |
+| **Buzz Capital Solutions** | Business funding site with lead capture | [buzzcapitalsolutions.com](https://buzzcapitalsolutions.com) |
+| **Learning Lantern** | Adaptive AI learning and certification platform for insurance pros | [learninglantern.academy](https://learninglantern.academy) |
+| **Full Stack CRM** | AI lead discovery, scoring, outreach and booking platform | [Live app](https://fullstack-crm-nine.vercel.app) |
 
-### Autonomous GTM and Business Operations Platform
+---
 
-**Next.js | TypeScript | Supabase | PostgreSQL | AI Orchestration | Microsoft Graph | Resend | Firecrawl | Google Places | OpenStreetMap | Vercel**
+## Full Stack CRM: the engine
 
-A production CRM and automation platform built to operate real business workflows across multiple companies.
-
-The system currently supports two independent automation pipelines.
-
-### Field Services
-
-```text
-DISCOVER
-   ↓
-ENRICH
-   ↓
-RESEARCH
-   ↓
-SCORE
-   ↓
-OUTREACH
-   ↓
-FOLLOW UP
-   ↓
-REPLY CLASSIFICATION
-   ↓
-BOOKING
-   ↓
-HUMAN CLOSE
-````
-
-### Insurance
+An AI powered CRM that finds leads, researches them, scores them, reaches out, follows up, reads the replies, and books the meeting. A human closes.
 
 ```text
-DISCOVER
-   ↓
-ENRICH
-   ↓
-QUALIFY
-   ↓
-OUTREACH
-   ↓
-REPLY
-   ↓
-HUMAN REVIEW
+DISCOVER → ENRICH → RESEARCH → SCORE → OUTREACH → FOLLOW UP → CLASSIFY REPLY → BOOK → HUMAN CLOSE
 ```
 
-### Platform Capabilities
+- Routes work across multiple AI providers with failover, so one outage never stops the pipeline
+- AI output runs inside strict validation, audit logs, rate limits and human review
+- Suppression and compliance controls are built in, not bolted on
 
-* Automated lead discovery
-* Business data enrichment
-* Website crawling and extraction
-* Internet research
-* Identity validation
-* AI lead scoring
-* Evidence-backed personalization
-* Automated outreach sequences
-* Follow-up orchestration
-* Transactional email infrastructure
-* Outlook reply ingestion
-* Reply classification
-* Automated booking workflows
-* Human escalation
-* Audit trails
-* Suppression controls
-* Rate limiting
-* Cost controls
-* Automation monitoring
-* Failure recovery
-* Compliance protections
-
-The two business pipelines share infrastructure where appropriate while maintaining separate scoring logic, records, timing, qualification rules, reply policies, and automation permissions.
-
-**Shared infrastructure does not mean shared risk policy.**
+> **AI is probabilistic. Business systems cannot be.**
 
 ---
 
-## AI Architecture
+## Stack
 
-The platform uses multiple AI providers instead of depending on one model or vendor.
-
-Current routing includes:
-
-```text
-Ollama
-Gemini
-Groq
-Anthropic
-```
-
-Different model chains handle different tasks:
-
-```text
-Classification
-Lead Scoring
-Structured Extraction
-Research Interpretation
-Message Generation
-Data Cleanup
-```
-
-Provider chains can fail over based on availability and task requirements.
-
-AI failures fail closed instead of allowing uncertain output to silently propagate through the business workflow.
-
-### Design Principle
-
-> AI is probabilistic. Business systems cannot be.
-
-The models operate inside deterministic application logic, validation, transactional database operations, audit logging, rate limits, suppression rules, monitoring, and human review boundaries.
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 
 ---
 
-## Production Reliability
+## By the numbers
 
-The CRM includes production controls designed around failure rather than assuming the happy path always works.
+<div align="center">
 
-Examples include:
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=PeterdQuinn&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PeterdQuinn&layout=compact&theme=tokyonight&hide_border=true" />
 
-* Transactional email outbox
-* Atomic state changes
-* Duplicate-send prevention
-* Interrupted-send recovery
-* Advisory locking
-* Retry logic
-* Provider failover
-* AI failure protection
-* Audit history
-* Daily sending limits
-* Suppression by communication channel
-* Identity gates for researched data
-* Evidence requirements for personalized outreach
-* Monitoring for failed or stalled automation
-* Dead-man alerts when systems appear healthy but no useful work is happening
-* Automated contract tests covering previously observed failure conditions
+<img src="https://streak-stats.demolab.com?user=PeterdQuinn&theme=tokyonight&hide_border=true" />
 
-The goal is not simply to automate more.
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PeterdQuinn&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
-The goal is to automate without losing control of the system.
+</div>
 
 ---
 
-# Learning Lantern
+## Why I build this way
 
-### Adaptive AI Learning and Competency Platform
-
-**[learninglantern.academy](https://learninglantern.academy)**
-
-Learning Lantern is a live professional learning platform built initially around insurance education.
-
-The platform is designed around measurable understanding rather than passive course completion.
-
-It tracks what a learner understands, where misconceptions appear, how they reason through scenarios, and what should happen next.
-
-### Platform Capabilities
-
-* Adaptive AI instruction
-* Open-ended learner checkpoints
-* Sequential server-enforced progression
-* Learner profiles and context
-* Scenario-based evaluation
-* Misconception detection
-* Certification gating
-* Organization administration
-* Role-based access
-* Consent workflows
-* Privacy workflows
-* Audit records
-* Post-certification guidance
-* Personalized prospecting workflows
-* Positioning and messaging generation
-* Human review boundaries
-* AI guardrails
-
-The AI is specifically restricted from inventing:
-
-* Carrier values
-* Tax outcomes
-* Guarantees
-* Legal conclusions
-* Unsupported financial claims
-
-The first market is insurance, where technical education, suitability, compliance, and explanation quality matter.
-
-I also hold a **Life & Health Insurance Producer license across five states**, giving me direct exposure to the workflows and problems the platform is designed around.
-
----
-
-# Production Experience
-
-## The Mint Cannabis
-
-### Full Stack Engineer
-
-Worked across production e-commerce and digital infrastructure supporting:
-
-* 37+ storefronts
-* 7 states
-* $1M+ in monthly transaction volume
-* 70,000+ product migration
-* 120,000+ customer communication audience
-
-### Work Included
-
-* React development
-* Shopify
-* Google Cloud Platform
-* Algolia
-* Dutchie integrations
-* Alpine IQ
-* GA4
-* Customer data
-* Analytics
-* Marketing infrastructure
-* WordPress
-* Laravel
-* Large-scale product migration
-* Production troubleshooting
-* Multi-state operational systems
-
-Working inside a regulated multi-state company reinforced one thing:
-
-The difficult part of production engineering is rarely building the happy path.
-
-The real work is handling:
-
-```text
-Data integrity
-Failure states
-Legacy systems
-Third-party APIs
-Real users
-Real revenue
-Operational constraints
-Compliance requirements
-Production deadlines
-```
-
----
-
-# Full Stack Services
-
-### Founder & Software Engineer
-
-**[fullstackservicesllc.net](https://www.fullstackservicesllc.net)**
-
-I work directly with business owners to turn operational problems into software.
-
-Projects have included:
-
-* Custom CRM systems
-* Field service software
-* Scheduling systems
-* Lead generation infrastructure
-* Automated customer workflows
-* AI operations systems
-* Internal dashboards
-* E-commerce platforms
-* Analytics systems
-* Cloud migrations
-* Marketing automation
-* API integrations
-* Business process automation
-* AI-assisted operational workflows
-
-I am comfortable owning the entire path from problem discovery to production.
-
-```text
-CUSTOMER CONVERSATION
-        ↓
-WORKFLOW DISCOVERY
-        ↓
-SYSTEM DESIGN
-        ↓
-ARCHITECTURE
-        ↓
-IMPLEMENTATION
-        ↓
-DEPLOYMENT
-        ↓
-MONITORING
-        ↓
-ITERATION
-```
-
-That end-to-end ownership is the part of engineering I enjoy most.
-
----
-
-# Engineering Philosophy
-
-I care about systems that survive contact with reality.
-
-That means thinking beyond whether a feature works once.
-
-I think about questions like:
-
-```text
-What happens when the API fails?
-
-What happens when the model is wrong?
-
-What happens when two jobs execute at the same time?
-
-What happens when an email sends but the database write fails?
-
-What happens when an external provider times out?
-
-What happens when scraped data cannot be verified?
-
-What happens when automation should stop?
-
-What happens when the AI provider goes down?
-
-What happens when a workflow partially completes?
-
-What does the human need to see when something breaks?
-```
-
-The difference between a demo and a production system is usually hidden inside those questions.
-
----
-
-# Technical Stack
-
-## Applied AI
-
-![AI](https://img.shields.io/badge/Applied_AI-111111?style=for-the-badge)
-
-`Agentic Workflows`
-`LLM Orchestration`
-`AI Agents`
-`Structured Extraction`
-`Classification`
-`AI Scoring`
-`Prompt Engineering`
-`Context Engineering`
-`Human in the Loop`
-`Guardrails`
-`Model Failover`
-`Tool Calling`
-`RAG`
-`Workflow Automation`
-
----
-
-## Languages
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge\&logo=typescript\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge\&logo=solidity\&logoColor=white)
-
----
-
-## Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge\&logo=tailwind-css\&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-
----
-
-## Backend & Data
-
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge\&logo=node.js\&logoColor=white)
-![Express](https://img.shields.io/badge/Express-404D59?style=for-the-badge\&logo=express)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge\&logo=supabase\&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge\&logo=mongodb\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge\&logo=mysql\&logoColor=white)
-
----
-
-## Cloud & Infrastructure
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazon-aws\&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge\&logo=google-cloud\&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge\&logo=docker\&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge\&logo=github-actions\&logoColor=white)
-
----
-
-## AI Providers & Tooling
-
-`Anthropic`
-`Gemini`
-`Groq`
-`Ollama`
-`Firecrawl`
-`Microsoft Graph`
-`Google Places`
-`OpenStreetMap`
-`Resend`
-`Svix`
-`Calendly`
-
----
-
-## Commerce & Business Platforms
-
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge\&logo=shopify\&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge\&logo=wordpress\&logoColor=white)
-![Google Analytics](https://img.shields.io/badge/Analytics-E37400?style=for-the-badge\&logo=google-analytics\&logoColor=white)
-![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge\&logo=hubspot\&logoColor=white)
-
----
-
-# What I Work On
-
-### Applied AI
-
-Production AI systems, agentic workflows, orchestration, automation, guardrails, AI-integrated applications, and human-in-the-loop systems.
-
-### FinTech & InsurTech
-
-Financial services workflows, insurance technology, regulated systems, operational automation, and professional education platforms.
-
-### Full Stack Product Engineering
-
-Architecture through production across frontend, backend, databases, integrations, infrastructure, and deployment.
-
-### Forward Deployed Engineering
-
-Working directly with customers, understanding their real workflows, and turning operational problems into production software.
-
-### Business Automation
-
-Replacing disconnected software and repetitive manual processes with integrated systems and autonomous workflows.
-
----
-
-# Current Focus
-
-I am especially interested in engineering teams working on:
-
-* Applied AI
-* Agentic systems
-* FinTech
-* InsurTech
-* Enterprise automation
-* Forward deployed engineering
-* AI-native SaaS
-* Complex operational software
-* Regulated AI systems
-* Financial infrastructure
-
-I am most useful in environments where the problem is not fully defined and the engineer is expected to understand the business, design the system, and ship it.
-
----
-
-# Selected Platforms
-
-### Full Stack CRM
-
-Production AI and business automation infrastructure
-
-**[https://fullstack-crm-nine.vercel.app](https://fullstack-crm-nine.vercel.app)**
-
-### Learning Lantern
-
-Adaptive AI professional learning and competency platform
-
-**[https://learninglantern.academy](https://learninglantern.academy)**
-
-### Full Stack Services
-
-Custom software, AI systems, and technical consulting
-
-**[https://fullstackservicesllc.net](https://fullstackservicesllc.net)**
+I've worked in special education since 2006. That work taught me to watch how real people actually use things, and to build for them, not for a demo. I bring that same habit to every business I build for.
 
 ---
 
 <div align="center">
 
-## Peter D. Quinn
+### Losing leads because nobody called back in time?
 
-**Applied AI Engineer | Full Stack Engineer | Systems Architect | Technical Founder**
+[![Free Missed Lead Check](https://img.shields.io/badge/Free_Missed_Lead_Check-00FF88?style=for-the-badge)](https://fullstackservicesllc.org/missed-lead-check)
+[![Book a Call](https://img.shields.io/badge/Book_a_Call-0A0A0A?style=for-the-badge)](https://fullstackservicesllc.org/book)
 
-Phoenix, Arizona
+**Mesa, Arizona**
 
-[LinkedIn](https://www.linkedin.com/in/peterdquinn31/) •
-[Full Stack Services](https://www.fullstackservicesllc.net) •
-[Learning Lantern](https://learninglantern.academy) •
-[X](https://x.com/Full_Stack_P)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,100:00FF88&height=100&section=footer" />
 
 </div>
-
